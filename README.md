@@ -28,3 +28,7 @@ These are not NAB's official scores. NAB labels wide windows, which lowers point
 ## Docker (train first)
     docker build -t ts-anomaly .
     docker run -p 8000:8000 ts-anomaly
+
+## Troubleshooting documents
+The pages in `docs/` are synthetic, AI-written examples for testing retrieval.
+They are not real maintenance guidance.
